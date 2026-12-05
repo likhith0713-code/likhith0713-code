@@ -8,7 +8,7 @@
 
 * 🎓 **Status:** IT Student exploring the vast world of data and artificial intelligence.
 * 🔭 **I’m currently working on:** Building my foundational coding skills and setting up my developer environment.
-* 🌱 **I’m currently learning:** Enrolled in *Data Analytics with Gen AI* at Dhee Coding Lab!
+* 🌱 **I’m currently learning:** Enrolled in *Data Analytics with Gen AI* at unlox!
 * 👯 **I’m looking to collaborate on:** Beginner-friendly Python or data projects to practice what I learn.
 * 🤝 **I’m looking for help with:** Navigating the best resources for absolute beginners in Data Analytics and AI.
 * 💬 **Ask me about:** Why I decided to pivot into data/AI, or my favorite tech tools so far.
